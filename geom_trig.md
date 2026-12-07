@@ -134,15 +134,27 @@ Hyperbolic trig is an entirely different beast. I'm willing to believe most peop
 
 Area moments of inertia are a useful concept in solid mechanics and analysis of structures.  However, since they are a purely geometric concept, they live here.  
 
-Most students learn about "inertia" in the context of physics with objects of mass.  Objects have translational "inertia" as a by-product of their total mass.  Objects have rotational "inertia" as a by-product of how their mass is distributed relative to a defined axis of rotation.  
-
-In order to prescribe the idea of inertia to a 2-D geometry (which is physically massless) we simply extend the concept of mass. If in a 3-D object, mass is associated with the volume of a body, in 2-D mass must be associated with an area of a shape.  
+Most students learn about "inertia" in the context of physics with objects of mass.  Objects have translational "inertia" as a by-product of their total mass.  Objects have rotational "inertia" as a by-product of how their mass is distributed relative to a defined axis of rotation.  In order to prescribe the idea of inertia to a 2-D geometry (which is physically massless) we simply extend the concept of mass. If in a 3-D object, mass is associated with the volume of a body, in 2-D mass must be associated with an area of a shape.  
 
 For an arbitrary 2-D geometry, there is both a planar area moment of inertia ($I$) and a polar area moment of inertia ($J$).  $I$ is the area moment of inertia of the geometry about any axis that is coplanar with the geometry itself.  $J$ is the area moment of inertia of the geometry about any axis that is perpendicular to the plane of the geometry itself.  Best imagine an infinitely thin frisbee.  When you toss that frisbee in the conventional way, it is rotating with inertia $J$.  However, at the start of a game when you flip it as a makeshift coin toss to see who starts, that is the frisbee rotating with inertia $I$.  Technically so long as we are rotating these geometries in 3-D, their full inertial behavior is a tensor, but that's just obnoxiously overkill for 2-D shapes.  
 
-The general form of either $I$ or $J$ is given by 
+The general form of $I$ and $J$ for an arbitrary 2-D geometry is given below alongside a reference figure. 
+
+$$
+\begin{align*}
+  I_x &= \int_A y^2 dA \\
+  I_y &= \int_A x^2 dA \\
+  J &= \int_A r^2 dA = \int_A x^2 + y^2 dA = I_x + I_y
+\end{align*}
+$$
+<figure align="center">
+  <img src="/assets/images/area_moment_inertia.jpg" width="700">
+  <figcaption>$I_x, I_y, J$ of an arbitrary 2-D shape </figcaption>
+</figure>
 
 ### Common Examples
+
+These are the area moments of inertia of common parameterized geometries.  They are considered common because these are common structural beam cross-sections, the primary use-case for area moments of inertia. 
 
 ## Inertia Tactics
 

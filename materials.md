@@ -48,7 +48,7 @@ Let's examine a block of material.  Formally, we prescribe this material to be i
   <figcaption>Uniaxial stress on a representative material element of a generic isotropic material</figcaption>
 </figure>
 
-We see that initially, the block is a 1mm cube.  Thus, when a tensile load of 100 N is applied, by definition of stress our element is under an initial tensile stress of $\sigma_i = 100 ~\text{N/mm}^2$.  This stress results in a strain.  The final, deformed cube of this material is now 2 mm long (elongation in the direction of the principal stress). Thus, its final strain must be $\epsilon_f = \frac{L_i}{L_f} = 2$ right?  
+We see that initially, the block is a 1mm cube.  Thus, when a tensile load of 100 N is applied, by definition of stress our element is under an initial tensile stress of $\sigma_i = 100 ~\text{N/mm}^2$.  This stress results in a strain.  The final, deformed cube of this material is now 2 mm long (elongation in the direction of the principal stress). Thus, its final strain must be $\epsilon_f = \frac{L_f}{L_i} = 2$ right?  
 
 Only partially.  It is critical to realize that stress/strain is a nonlinear calculus, and not simply an initial/final value problem. This is where we introduce the concept of engineering vs true stress and strain. 
 
