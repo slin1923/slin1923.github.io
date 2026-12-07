@@ -3,13 +3,18 @@ layout: default
 title: Geometry
 ---
 <font size="5">Index</font>
-- [Trigonometry](#trigonometry)
-  - [Triangles](#triangles)
+- [2D Geometry](#2d-geometry)
+  - [Trigonometry](#trigonometry)
     - [Law of Cosines](#law-of-cosines)
     - [Law of Sines](#law-of-sines)
   - [sin, cos, tan, csc, sec, cot](#sin-cos-tan-csc-sec-cot)
   - [arcsin, arccos, arctan, arcsec, arccsc, arccot](#arcsin-arccos-arctan-arcsec-arccsc-arccot)
   - [Hyperbolic Trig](#hyperbolic-trig)
+  - [Area Moments of Inertia](#area-moments-of-inertia)
+    - [Common Examples](#common-examples)
+  - [Inertia Tactics](#inertia-tactics)
+    - [Parallel Axis Theorem](#parallel-axis-theorem)
+    - ["Negative" Mass](#negative-mass)
 - [3D World](#3d-world)
   - [Coordinate Systems](#coordinate-systems)
     - [Cartesian](#cartesian)
@@ -29,11 +34,11 @@ title: Geometry
   - [Hyperbola ($e\>1$)](#hyperbola-e1)
 - [Quadratic Hypergeometries](#quadratic-hypergeometries)
 
-# Trigonometry
+# 2D Geometry
 
 Probably the most basic concepts covered on this website just fyi. 
 
-## Triangles
+## Trigonometry
 The following two laws apply for **ANY** triangle with side lengths and associated opposite angles arbitrarily defined like so. 
 
 <figure align="center">
@@ -124,6 +129,26 @@ $$
 ## Hyperbolic Trig
 
 Hyperbolic trig is an entirely different beast. I'm willing to believe most people either forget, or are entirely unaware, that these exist.  So we start basic this time. 
+
+## Area Moments of Inertia
+
+Area moments of inertia are a useful concept in solid mechanics and analysis of structures.  However, since they are a purely geometric concept, they live here.  
+
+Most students learn about "inertia" in the context of physics with objects of mass.  Objects have translational "inertia" as a by-product of their total mass.  Objects have rotational "inertia" as a by-product of how their mass is distributed relative to a defined axis of rotation.  
+
+In order to prescribe the idea of inertia to a 2-D geometry (which is physically massless) we simply extend the concept of mass. If in a 3-D object, mass is associated with the volume of a body, in 2-D mass must be associated with an area of a shape.  
+
+For an arbitrary 2-D geometry, there is both a planar area moment of inertia ($I$) and a polar area moment of inertia ($J$).  $I$ is the area moment of inertia of the geometry about any axis that is coplanar with the geometry itself.  $J$ is the area moment of inertia of the geometry about any axis that is perpendicular to the plane of the geometry itself.  Best imagine an infinitely thin frisbee.  When you toss that frisbee in the conventional way, it is rotating with inertia $J$.  However, at the start of a game when you flip it as a makeshift coin toss to see who starts, that is the frisbee rotating with inertia $I$.  Technically so long as we are rotating these geometries in 3-D, their full inertial behavior is a tensor, but that's just obnoxiously overkill for 2-D shapes.  
+
+The general form of either $I$ or $J$ is given by 
+
+### Common Examples
+
+## Inertia Tactics
+
+### Parallel Axis Theorem
+
+### "Negative" Mass
 
 # 3D World
 

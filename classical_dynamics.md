@@ -232,6 +232,8 @@ How do we translate a $\dot{Q}, \dot{q}, [\dot{\phi}, \dot{\theta}, \dot{\psi}] 
 
 # Inertia Tensors
 
+Here I assume sound understanding of the concept of rotational inertia.  For a breakdown of the first-principles geometry behind rotational inertia as well as common tactics for finding the inertia of complex shapes, see the [geometry](geom_trig.md) page. 
+
 # Lagrangian Mechanics
 
 ## Lagrange Multiplier
