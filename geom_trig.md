@@ -141,14 +141,14 @@ For an arbitrary 2-D geometry, there is both a planar area moment of inertia ($I
 The general form of $I$ and $J$ for an arbitrary 2-D geometry is given below alongside a reference figure. 
 
 $$
-\begin{align*}
+\begin{aligned}
   I_x &= \int_A y^2 dA \\
   I_y &= \int_A x^2 dA \\
   J &= \int_A r^2 dA = \int_A x^2 + y^2 dA = I_x + I_y
-\end{align*}
+\end{aligned}
 $$
 <figure align="center">
-  <img src="/assets/images/area_moment_inertia.jpg" width="700">
+  <img src="/assets/images/area_moment_inertia.jpg" width="500">
   <figcaption>$I_x, I_y, J$ of an arbitrary 2-D shape </figcaption>
 </figure>
 
@@ -157,6 +157,7 @@ $$
 These are the area moments of inertia of common parameterized geometries.  They are considered common because these are common structural beam cross-sections, the primary use-case for area moments of inertia. 
 
 ## Inertia Tactics
+
 
 ### Parallel Axis Theorem
 
